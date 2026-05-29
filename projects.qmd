@@ -1,0 +1,83 @@
+---
+title: "Projects"
+---
+
+## Selected Engineering Projects
+
+These projects highlight my experience in civil, environmental, water resources, stormwater, wastewater, transportation, and infrastructure engineering.
+
+::: {.projects-grid}
+
+::: {.project-card}
+![](images/stormwater.jpg){.project-img}
+
+### Municipal Stormwater & Wastewater Design
+
+Designed and supported stormwater and wastewater infrastructure systems for municipal projects. Work included drainage planning, hydraulic calculations, permitting documents, technical reports, and coordination with multidisciplinary teams.
+
+**Skills Used:** Stormwater Management, Wastewater Design, HEC-RAS, HydroCAD, StormCAD, AutoCAD, Civil 3D
+
+[View Details](#){.btn .btn-primary}
+:::
+
+::: {.project-card}
+![](images/water-distribution.jpg){.project-img}
+
+### Water Distribution System Design
+
+Designed and supported water distribution network planning for large-scale infrastructure service areas. The work focused on reliable system layout, flow capacity, infrastructure planning, and engineering documentation.
+
+**Skills Used:** Water System Design, Hydraulic Modeling, Infrastructure Planning, Technical Reporting
+
+[View Details](#){.btn .btn-primary}
+:::
+
+::: {.project-card}
+![](images/bridge.jpg){.project-img}
+
+### Fairfax County Bridge Maintenance Optimization
+
+Analyzed bridge maintenance strategies to support better infrastructure asset management. The project focused on prioritization, maintenance planning, and cost-effective decision-making for public infrastructure.
+
+**Skills Used:** Infrastructure Management, Bridge Maintenance, Optimization, Project Planning
+
+[View Details](#){.btn .btn-primary}
+:::
+
+::: {.project-card}
+![](images/air-pollution.jpg){.project-img}
+
+### San Diego County Air Pollution Analysis
+
+Analyzed air pollution patterns and environmental data to better understand public health and environmental impacts. The project focused on identifying trends and communicating results through technical analysis.
+
+**Skills Used:** Environmental Engineering, Data Analysis, GIS, Technical Reporting
+
+[View Details](#){.btn .btn-primary}
+:::
+
+::: {.project-card}
+![](images/wastewater.jpg){.project-img}
+
+### Wastewater Treatment & Sewer Network Design
+
+Designed wastewater treatment systems and sewer collection networks. Work included engineering calculations, technical memoranda, environmental compliance support, and construction coordination.
+
+**Skills Used:** Wastewater Engineering, Sewer Design, Environmental Compliance, Engineering Calculations
+
+[View Details](#){.btn .btn-primary}
+:::
+
+::: {.project-card}
+![](images/engineering-design.jpg){.project-img}
+
+### Civil Infrastructure Design
+
+Supported roadway, drainage, water, wastewater, and infrastructure design projects. Prepared engineering plans, reports, specifications, and permitting documentation.
+
+**Skills Used:** AutoCAD, Civil 3D, MicroStation, Permitting, Design Documentation
+
+[View Details](#){.btn .btn-primary}
+:::
+
+:::

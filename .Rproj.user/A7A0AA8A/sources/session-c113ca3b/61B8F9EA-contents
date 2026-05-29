@@ -1,0 +1,54 @@
+---
+title: "Anita Khanal"
+subtitle: "Civil & Environmental Engineer | Water, Wastewater, Stormwater & Infrastructure"
+---
+
+::: {.hero}
+# Anita Khanal
+
+## Civil & Environmental Engineer
+
+Results-driven Civil & Environmental Engineer pursuing an **M.S. in Civil & Infrastructure Engineering at George Mason University**, with **7+ years of experience** in water, wastewater, stormwater, roadway, and infrastructure engineering projects.
+
+[View Experience](experience.qmd){.btn .btn-primary} [View Projects](projects.qmd){.btn .btn-outline-primary} [Download Resume](resume.qmd){.btn .btn-outline-secondary}
+:::
+
+## About Me
+
+I am passionate about designing sustainable infrastructure solutions that improve communities and support long-term resilience. My experience includes municipal water and wastewater design, stormwater management, hydraulic and hydrologic modeling, permitting documentation, technical reporting, project coordination, and environmental compliance support.
+
+## Education
+
+**M.S. Civil & Infrastructure Engineering**  
+George Mason University — Expected 2026
+
+**B.S. Civil Engineering**  
+ACME Engineering College, Nepal
+
+## Core Skills
+
+::: {.skills-grid}
+::: {.skill-card}
+### Water & Wastewater
+Water distribution systems, wastewater treatment, sewer networks, stormwater management
+:::
+
+::: {.skill-card}
+### Modeling & Analysis
+HEC-RAS, HEC-HMS, SWMM, HydroCAD, StormCAD, hydraulic modeling, hydrologic modeling
+:::
+
+::: {.skill-card}
+### Design Software
+AutoCAD, Civil 3D, MicroStation, ArcGIS, engineering plans, permitting documentation
+:::
+
+::: {.skill-card}
+### Programming & Data
+Python, SQL, technical reporting, environmental data analysis
+:::
+:::
+
+## Professional Interests
+
+Water Resources • Environmental Engineering • Transportation Engineering • Land Development • Infrastructure Planning

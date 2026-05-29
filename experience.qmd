@@ -1,0 +1,32 @@
+---
+title: "Experience"
+---
+
+## Professional Experience
+
+::: {.timeline-card}
+### Civil Design Engineer  
+**Remote, TX | 2022–2024**
+
+- Designed municipal water, wastewater, roadway, and stormwater infrastructure systems.
+- Performed hydraulic and hydrologic modeling using HEC-RAS, HydroCAD, and StormCAD.
+- Prepared engineering plans, reports, specifications, and permitting documentation.
+:::
+
+::: {.timeline-card}
+### Civil Engineer / Project Manager  
+**Apex Construction | 2018–2022**
+
+- Managed 30+ infrastructure projects involving water systems and drainage infrastructure.
+- Led budgeting, scheduling, quality control, and construction coordination.
+- Designed a water distribution network serving more than 800,000 residents.
+:::
+
+::: {.timeline-card}
+### Wastewater Engineer  
+**GIDA Nepal Pvt. Ltd. | 2018–2022**
+
+- Designed wastewater treatment systems and sewer collection networks.
+- Prepared engineering calculations and technical memoranda.
+- Supported environmental compliance and construction coordination.
+:::

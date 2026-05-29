@@ -1,0 +1,17 @@
+---
+title: "Contact"
+---
+
+## Let’s Connect
+
+I am open to civil engineering, environmental engineering, water resources, transportation, infrastructure, and land development opportunities.
+
+::: {.contact-card}
+**Location:** Falls Church, Virginia  
+**Phone:** 571-337-1317  
+**Email:** [anitakhanal2024@outlook.com](mailto:anitakhanal2024@outlook.com)
+:::
+
+## Areas of Interest
+
+Water Resources • Environmental Engineering • Transportation Engineering • Land Development

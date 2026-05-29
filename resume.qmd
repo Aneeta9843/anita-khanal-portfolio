@@ -1,0 +1,21 @@
+---
+title: "Resume"
+---
+
+## Resume
+
+Download my updated resume below.
+
+[Download My Resume](Anita_Khanal_Resume.docx){.btn .btn-primary}
+
+## Professional Summary
+
+Results-driven Civil & Environmental Engineer pursuing an M.S. in Civil & Infrastructure Engineering at George Mason University with 7+ years of experience in water, wastewater, stormwater, and infrastructure engineering projects. Skilled in hydraulic modeling, technical reporting, permitting, and multidisciplinary project coordination.
+
+## Technical Skills
+
+HEC-RAS, HEC-HMS, SWMM, ArcGIS, AutoCAD, Civil 3D, HydroCAD, StormCAD, MicroStation, Python, SQL, Stormwater Management, Hydraulic Modeling, Water/Wastewater Design
+
+## Languages
+
+English, Nepali, Hindi, Spanish
